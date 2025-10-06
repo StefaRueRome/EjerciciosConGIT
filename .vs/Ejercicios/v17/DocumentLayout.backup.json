@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\estefanyrueda\\source\\repos\\Ejercicios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4538B3-3500-4AE2-8061-06B3088EE4F1}|Ejercicios\\Ejercicios.vcxproj|C:\\Users\\estefanyrueda\\source\\repos\\Ejercicios\\Ejercicios\\Ejercicios.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FD4538B3-3500-4AE2-8061-06B3088EE4F1}|Ejercicios\\Ejercicios.vcxproj|solutionrelative:Ejercicios\\Ejercicios.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ejercicios.cpp",
+              "DocumentMoniker": "C:\\Users\\estefanyrueda\\source\\repos\\Ejercicios\\Ejercicios\\Ejercicios.cpp",
+              "RelativeDocumentMoniker": "Ejercicios\\Ejercicios.cpp",
+              "ToolTip": "C:\\Users\\estefanyrueda\\source\\repos\\Ejercicios\\Ejercicios\\Ejercicios.cpp",
+              "RelativeToolTip": "Ejercicios\\Ejercicios.cpp",
+              "ViewState": "AgIAAAMAAABwMjMzMzMLwAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-06T17:44:43.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
